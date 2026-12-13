@@ -1,0 +1,28 @@
+EDG - ENTERPRISE
+DEVICE
+GATEWAY
+
+SATURDAY:
+
+TEAM
+STATUS
+
+common
+mono
+repo
+
+
+<GITHUB_TOKEN_REDACTED>
+
+
+	git -c credential.helper=clone https://github.com/avexa-manah-codev/ami_saas_platform.git
+
+
+11**@Avex*
+
+
+
+git -c credential.helper=clone https://github.com/avexa-manah-codev/mnh.meter.simulator.git
+
+
+git -c credential.helper= clone https://github.com/avexa-manah-codev/mnh.meter.simulator.git

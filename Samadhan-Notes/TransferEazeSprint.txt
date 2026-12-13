@@ -1,0 +1,45 @@
+13-14 June
+######################
+1)    add cache for photo and video fetch -------------- done
+9)    ending parcle photo option for user type vehicle ------------ done
+11)   add engine cc for bike and car in user app and height , lenght , width for parcel type ------------ done
+
+2)    Make driver app little royal
+
+10)   password encrypt ------- shivank
+
+
+
+need gst and pan :
+
+3)    Location api implementation by manjil2toe login id
+4)    razor pay account by manjil2toe id
+5)    gst registration
+6)    terms and condition between vendors and transfereaze
+7)    terms and condition between users and transfereaze
+8)    mobile otp provider dlt registration
+
+
+
+
+20-21 June
+######################333
+
+Amit:
+
+*) Add logo in vehicle login screen ------------- done
+*) Royal theme in show list of transfer request ---------- done
+*) Logout in Menu ------------ done
+*) before pick up otp , image upload is mandatory ------ design not correct (let's support image upload service is down, and user is good to share the 
+completion otp than what is the problem)
+*) Payment view breakup
+
+ 
+
+Shivank:
+
+*) wallet implementation
+*) passwrod encrypt
+*) Payment view breakup
+*) ui menu css
+*) Create Transfer REquest header name correct

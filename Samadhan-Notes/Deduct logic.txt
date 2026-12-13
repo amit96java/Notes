@@ -1,0 +1,16 @@
+vendor took subscription:
+
+1) tranfer reques can crete
+2) vehcile assign nd tranfer
+
+
+
+lead generation
+
+(25 rs per lead) when vendor click on view package
+
+2% when vendor accept
+
+2% vehcile start the ride
+
+(8% - already deduct) remaining deduct on completion 
