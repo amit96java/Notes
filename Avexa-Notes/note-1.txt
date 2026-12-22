@@ -26,3 +26,13 @@ git -c credential.helper=clone https://github.com/avexa-manah-codev/mnh.meter.si
 
 
 git -c credential.helper= clone https://github.com/avexa-manah-codev/mnh.meter.simulator.git
+
+
+git -c credential.helper= clone https://github.com/avexa-manah-codev/mnh.edg.api.git
+
+git -c credential.helper= clone https://github.com/avexa-manah-codev/mnh.hes.api.git
+
+
+git -c credential.helper= clone https://github.com/avexa-manah-codev/mnh.mdm.api.git
+
+git -c credential.helper= clone https://github.com/avexa-manah-codev/mnh.security.api.git

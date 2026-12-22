@@ -33,3 +33,11 @@ if it is vehicle app then
 update CLAUDE.md file with the latest details which we discussed and implemented
 and keep vehicle app CLAUDE.md copy in C:\Guru\Notes\claude\vehicle-app location
 </vehicle-app>
+
+
+
+#################################################################################
+
+1) Take latest pull from origin test branch to local test branch
+2) Take latest pull from origin main/master branch to local main/master branch
+3) merge main/master branch into the test branch

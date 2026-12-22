@@ -72,7 +72,15 @@ ssh -o ConnectTimeout=10 `
     amitpal@10.10.0.4
 
 
+## 
+
+notepad C:\Windows\System32\drivers\etc\hosts
+
+(10.10.0.4 mongomanahdev.avexa.net)
+
 ## create tunnel between latop and hes server
+
+
 
 ssh -v -N -T `
     -o ConnectTimeout=10 `
@@ -80,7 +88,7 @@ ssh -v -N -T `
     -o ServerAliveInterval=30 `
     -o ServerAliveCountMax=3 `
     -o IdentitiesOnly=yes `
-    -i "$env:USERPROFILE\.ssh\id_ed25519" `
+    -i "C:\Users\Shri Mangalmurti Lap\.ssh\id_ed25519" `
     -L "127.0.0.1:14059:[2401:4900:9864:9d5a::2]:4059" `
     -L "127.0.0.1:14060:[2401:4900:9864:9d4d::2]:4059" `
     amitpal@10.10.0.4
