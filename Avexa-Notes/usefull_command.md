@@ -2,7 +2,11 @@ cd C:\Guru\Avexa\tools
 docker-compose up -d
 
 <Testing-Location>
-C:\Guru\Notes\Avexa-Notes\Feature-Testing
+
+Add these findings in below location and file name should be meaningfull and content should be easy to read
+because these content will be read by fresher . Also add example.
+
+C:\Guru\Notes\Avexa-Notes\feature-docs
 </Testing-Location>
 
 
